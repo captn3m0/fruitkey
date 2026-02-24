@@ -1,0 +1,9 @@
+.claude
+menucli
+swift-parsing
+.venv/
+__pycache__/
+*.egg-info/
+parser.out
+parsetab.py
+dist/
