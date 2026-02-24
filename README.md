@@ -10,7 +10,6 @@ It can also introspect running apps to generate starter configs.
 
 - macOS
 - Python 3.14+
-- [uv](https://docs.astral.sh/uv/)
 - Accessibility permissions for your terminal (System Settings > Privacy &
   Security > Accessibility)
 
@@ -113,8 +112,8 @@ Remap shortcuts for one or more apps using a CSS-like block syntax:
 ```
 # All apps (NSGlobalDomain)
 * {
-    Copy = "@c"
-    Paste = "@v"
+    Copy = "^c"
+    Paste = "^v"
 }
 
 # Multiple apps
