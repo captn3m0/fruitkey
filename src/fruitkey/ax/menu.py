@@ -99,5 +99,5 @@ def _get_int(element, attr: str) -> int:
         return 0
     try:
         return int(value)
-    except TypeError, ValueError:
+    except (TypeError, ValueError):
         return 0
